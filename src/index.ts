@@ -21,7 +21,7 @@ app.get("/blogs", async (req: Request, res: Response) => {
 });
 
 app.get("/", (req: Request, res: Response) => {
-    res.send("blogs api");
+    res.send("test mongo");
 });
 
 const startApp = async () => {
